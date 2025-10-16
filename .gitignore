@@ -1,0 +1,16 @@
+cat > .gitignore << 'EOF'
+# Python / venv
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Data (behold GME om den er liten)
+# data/*
+# !data/GME_stock.csv
+EOF
